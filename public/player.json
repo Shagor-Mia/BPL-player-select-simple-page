@@ -6,7 +6,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "200000 USD",
+    "basePrice": "200000",
     "status": "Unsold",
     "ratings": 9.5,
     "image": "https://i.ibb.co.com/wNmBq0kX/virat.jpg"
@@ -18,7 +18,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "180000 USD",
+    "basePrice": "180000",
     "status": "Sold",
     "ratings": 9.3,
     "image": "https://i.ibb.co.com/yc642T67/rohit.jpg"
@@ -30,7 +30,7 @@
     "role": "Bowler (Spin)",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm legbreak googly",
-    "basePrice": "150000 USD",
+    "basePrice": "150000",
     "status": "Sold",
     "ratings": 9.2,
     "image": "https://i.ibb.co.com/7tCMrVw2/rasid.png"
@@ -42,7 +42,7 @@
     "role": "All-Rounder",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
-    "basePrice": "170000 USD",
+    "basePrice": "170000",
     "status": "Sold",
     "ratings": 8.8,
     "image": "https://i.ibb.co.com/3y31fm3Z/glenn.jpg"
@@ -54,7 +54,7 @@
     "role": "Wicketkeeper Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "120000 USD",
+    "basePrice": "120000",
     "status": "Unsold",
     "ratings": 8.9,
     "image": "https://i.ibb.co.com/60KMZTT6/josh.jpg"
@@ -66,7 +66,7 @@
     "role": "Bowler (Pace)",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast",
-    "basePrice": "160000 USD",
+    "basePrice": "160000",
     "status": "Sold",
     "ratings": 9.4,
     "image": "https://i.ibb.co.com/s9jcKRc4/bumrah.jpg"
@@ -78,7 +78,7 @@
     "role": "All-Rounder",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Slow left-arm orthodox",
-    "basePrice": "100000 USD",
+    "basePrice": "100000",
     "status": "Unsold",
     "ratings": 8.5,
     "image": "https://i.ibb.co.com/DPbTK5qh/sakib.jpg"
@@ -90,7 +90,7 @@
     "role": "Batsman",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "140000 USD",
+    "basePrice": "140000",
     "status": "Sold",
     "ratings": 9.0,
     "image": "https://i.ibb.co.com/5hQKZR42/warner.jpg"
@@ -102,7 +102,7 @@
     "role": "All-Rounder",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
-    "basePrice": "150000 USD",
+    "basePrice": "150000",
     "status": "Sold",
     "ratings": 9.1,
     "image": "https://i.ibb.co.com/60JnKNRp/russell.jpg"
@@ -114,7 +114,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "130000 USD",
+    "basePrice": "130000",
     "status": "Unsold",
     "ratings": 9.3,
     "image": "https://i.ibb.co.com/bgWfXBmc/babar.jpg"
@@ -126,7 +126,7 @@
     "role": "Bowler (Pace)",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast",
-    "basePrice": "140000 USD",
+    "basePrice": "140000",
     "status": "Sold",
     "ratings": 9.0,
     "image": "https://i.ibb.co.com/9msn97X9/rabada.jpg"
@@ -138,7 +138,7 @@
     "role": "Wicketkeeper Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "200000 USD",
+    "basePrice": "200000",
     "status": "Sold",
     "ratings": 9.6,
     "image": "https://i.ibb.co.com/YF07NbKv/doni.jpg"
@@ -150,7 +150,7 @@
     "role": "All-Rounder",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
-    "basePrice": "170000 USD",
+    "basePrice": "170000",
     "status": "Unsold",
     "ratings": 8.7,
     "image": "https://example.com/players/ben_stokes.jpg"
@@ -162,7 +162,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "120000 USD",
+    "basePrice": "120000",
     "status": "Sold",
     "ratings": 9.1,
     "image": "https://example.com/players/suryakumar_yadav.jpg"
@@ -174,7 +174,7 @@
     "role": "Bowler (Pace)",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Left-arm fast",
-    "basePrice": "190000 USD",
+    "basePrice": "190000",
     "status": "Sold",
     "ratings": 9.2,
     "image": "https://example.com/players/mitchell_starc.jpg"
@@ -186,7 +186,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "110000 USD",
+    "basePrice": "110000",
     "status": "Unsold",
     "ratings": 8.6,
     "image": "https://example.com/players/kane_williamson.jpg"
@@ -198,7 +198,7 @@
     "role": "All-Rounder",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
-    "basePrice": "150000 USD",
+    "basePrice": "150000",
     "status": "Sold",
     "ratings": 8.9,
     "image": "https://example.com/players/hardik_pandya.jpg"
@@ -210,7 +210,7 @@
     "role": "Bowler (Pace)",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Left-arm fast",
-    "basePrice": "130000 USD",
+    "basePrice": "130000",
     "status": "Unsold",
     "ratings": 8.8,
     "image": "https://example.com/players/shaheen_afridi.jpg"
@@ -222,7 +222,7 @@
     "role": "Wicketkeeper Batsman",
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "140000 USD",
+    "basePrice": "140000",
     "status": "Sold",
     "ratings": 9.0,
     "image": "https://example.com/players/rishabh_pant.jpg"
@@ -234,7 +234,7 @@
     "role": "Batsman",
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Not a bowler",
-    "basePrice": "100000 USD",
+    "basePrice": "100000",
     "status": "Unsold",
     "ratings": 8.7,
     "image": "https://example.com/players/faf_du_plessis.jpg"
