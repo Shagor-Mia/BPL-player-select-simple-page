@@ -1,18 +1,34 @@
 import React, { useState } from "react";
 import Icon from "../../assets/user-1.png";
 import flag from "../../assets/report-1.png";
-const PlayerCard = ({ player, setBalance, balance }) => {
+import { toast } from "react-toastify";
+const PlayerCard = ({
+  player,
+  setBalance,
+  balance,
+  setSelectedPlayers,
+  selectedPlayers,
+}) => {
   const [isSelected, setSelected] = useState(false);
 
   const handleSelected = (player) => {
     const playerPrice = player.basePrice;
+
     if (balance < playerPrice) {
-      alert("you have not enough coin");
+      toast("you have not enough coin");
       return;
     }
+    if (selectedPlayers.length === 6) {
+      toast(`you cant add more than 6 players`);
+      return;
+    }
+
     setSelected(true);
     setBalance(balance - playerPrice);
+    setSelectedPlayers([...selectedPlayers, player]);
+    toast("player selected");
   };
+
   return (
     <div key={player.id} className="card bg-base-100 w-96 shadow-sm p-2 mt-4">
       <figure>

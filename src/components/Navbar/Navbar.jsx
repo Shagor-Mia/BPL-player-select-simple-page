@@ -3,8 +3,8 @@ import navImg from "../../assets/logo.png";
 import dollar from "../../assets/dollar-1.png";
 const Navbar = ({ balance }) => {
   return (
-    <div>
-      <div className="navbar max-w-[1200px] mx-auto">
+    <div className=" w-full sticky top-0 bg-gray-100 z-50">
+      <div className="max-w-[1200px] mx-auto flex justify-between items-center py-3">
         <div className="flex-1">
           <a className="text-xl">
             <img src={navImg} alt="" />
